@@ -3,7 +3,7 @@
 ## Project Overview
 The Employee Management System is a Spring Boot RESTful application developed using Hibernate (JPA) and MySQL. It provides CRUD operations for managing Employees, Departments, Addresses, and Projects while demonstrating entity relationships such as One-to-One, Many-to-One, and Many-to-Many using Spring Data JPA.
 
-### Prerequisites
+## Prerequisites
 
 | Component     | Version      |
 |---------------|--------------|
@@ -65,7 +65,7 @@ The project is built using Maven and includes the following dependencies:
                           +------------------------------+
 ```
 
-### Relationship Summary
+## Relationship Summary
 | Entity | Relationship | Entity |
 |--------|--------------|--------|
 | Employee | One-to-One | Address |
@@ -352,7 +352,7 @@ employee-management/
 └── README.md
 ```
 
-### Directory Description
+## Directory Description
 
 | Directory/File                       | Description                                                                  |
 | ------------------------------------ | ---------------------------------------------------------------------------- |
@@ -367,7 +367,7 @@ employee-management/
 | `pom.xml`                            | Maven configuration file containing project dependencies and build settings. |
 
 
-### Reference Documentation
+## Reference Documentation
 For further reference, please consider the following sections:
 
 * [Official Apache Maven documentation](https://maven.apache.org/guides/index.html)
